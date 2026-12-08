@@ -1,42 +1,404 @@
-<testsuites id="" name="" tests="14" failures="0" skipped="0" errors="0" time="18.080212">
-<testsuite name="assertions.spec.js" timestamp="2026-11-16T23:18:03.349Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.64" errors="0">
-<testcase name="uso de assertions" classname="assertions.spec.js" time="5.64">
+<testsuites id="" name="" tests="42" failures="6" skipped="0" errors="0" time="132.766064">
+<testsuite name="assertions.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="chromium" tests="1" failures="0" skipped="0" time="9.554" errors="0">
+<testcase name="uso de assertions" classname="assertions.spec.js" time="9.554">
 </testcase>
 </testsuite>
-<testsuite name="example.spec.js" timestamp="2026-11-16T23:18:03.349Z" hostname="chromium" tests="2" failures="0" skipped="0" time="5.75" errors="0">
-<testcase name="has title" classname="example.spec.js" time="2.599">
+<testsuite name="example.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="chromium" tests="2" failures="0" skipped="0" time="15.917" errors="0">
+<testcase name="has title" classname="example.spec.js" time="7.732">
 </testcase>
-<testcase name="get started link" classname="example.spec.js" time="3.151">
-</testcase>
-</testsuite>
-<testsuite name="locators.spec.js" timestamp="2026-11-16T23:18:03.349Z" hostname="chromium" tests="4" failures="0" skipped="0" time="12.416" errors="0">
-<testcase name="mapeo de elementos" classname="locators.spec.js" time="3.791">
-</testcase>
-<testcase name="error de modo estricto" classname="locators.spec.js" time="2.913">
-</testcase>
-<testcase name="ID dinamico o carga de elementos" classname="locators.spec.js" time="3.094">
-</testcase>
-<testcase name="Tipos de espera" classname="locators.spec.js" time="2.618">
+<testcase name="get started link" classname="example.spec.js" time="8.185">
 </testcase>
 </testsuite>
-<testsuite name="Login.spec.js" timestamp="2026-11-16T23:18:03.349Z" hostname="chromium" tests="3" failures="0" skipped="0" time="11.457" errors="0">
-<testcase name="inicio de sesion" classname="Login.spec.js" time="4.898">
+<testsuite name="locators.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="chromium" tests="4" failures="0" skipped="0" time="16.453" errors="0">
+<testcase name="mapeo de elementos" classname="locators.spec.js" time="8.789">
 </testcase>
-<testcase name="usuario invalido" classname="Login.spec.js" time="3.199">
+<testcase name="error de modo estricto" classname="locators.spec.js" time="2.368">
 </testcase>
-<testcase name="contrasena invalida" classname="Login.spec.js" time="3.36">
+<testcase name="ID dinamico o carga de elementos" classname="locators.spec.js" time="2.637">
 </testcase>
-</testsuite>
-<testsuite name="Shop\cart.spec.js" timestamp="2026-11-16T23:18:03.349Z" hostname="chromium" tests="3" failures="0" skipped="0" time="17.488" errors="0">
-<testcase name="Agregar Samsung Galaxy S6 al carrito" classname="Shop\cart.spec.js" time="6.358">
-</testcase>
-<testcase name="Agregar Nokia Lumia 1520 al carrito" classname="Shop\cart.spec.js" time="5.524">
-</testcase>
-<testcase name="Agregar Sony Xperia Z5 al carrito" classname="Shop\cart.spec.js" time="5.606">
+<testcase name="Tipos de espera" classname="locators.spec.js" time="2.659">
 </testcase>
 </testsuite>
-<testsuite name="Shop\checkout.spec.js" timestamp="2026-11-16T23:18:03.349Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.048" errors="0">
-<testcase name="Compra completa" classname="Shop\checkout.spec.js" time="5.048">
+<testsuite name="Login.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="chromium" tests="3" failures="0" skipped="0" time="13.418" errors="0">
+<testcase name="inicio de sesion" classname="Login.spec.js" time="5.405">
+</testcase>
+<testcase name="usuario invalido" classname="Login.spec.js" time="4.148">
+</testcase>
+<testcase name="contrasena invalida" classname="Login.spec.js" time="3.865">
+</testcase>
+</testsuite>
+<testsuite name="Shop\cart.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="chromium" tests="3" failures="0" skipped="0" time="18.096" errors="0">
+<testcase name="Agregar Samsung Galaxy S6 al carrito" classname="Shop\cart.spec.js" time="6.509">
+</testcase>
+<testcase name="Agregar Nokia Lumia 1520 al carrito" classname="Shop\cart.spec.js" time="6.2">
+</testcase>
+<testcase name="Agregar Sony Xperia Z5 al carrito" classname="Shop\cart.spec.js" time="5.387">
+</testcase>
+</testsuite>
+<testsuite name="Shop\checkout.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.571" errors="0">
+<testcase name="Compra completa" classname="Shop\checkout.spec.js" time="5.571">
+</testcase>
+</testsuite>
+<testsuite name="assertions.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="firefox" tests="1" failures="1" skipped="0" time="22.67" errors="0">
+<testcase name="uso de assertions" classname="assertions.spec.js" time="22.67">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\assertions-uso-de-assertions-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\assertions-uso-de-assertions-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\assertions-uso-de-assertions-firefox\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeHidden() failed" type="expect.toBeHidden">
+<![CDATA[  [firefox] › assertions.spec.js:3:5 › uso de assertions ───────────────────────────────────────────
+
+    Error: expect(locator).toBeHidden() failed
+
+    Locator:  locator('#logInModal')
+    Expected: hidden
+    Received: visible
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeHidden" locator('#logInModal') with timeout 5000ms
+      - waiting for locator('#logInModal')
+        3 × locator resolved to <div tabindex="-1" role="dialog" id="logInModal" class="modal fade show" aria-labelledby="logInModalLabel">…</div>
+          - unexpected value "visible"
+        - waiting for navigation to finish...
+
+
+      38 |
+      39 |   // Espera a que desaparezca el modal
+    > 40 |   await expect(locatorModal).toBeHidden();
+         |                              ^
+      41 |
+      42 |   // Valida que el usuario inició sesión
+      43 |   const locatorUser = page.locator('#nameofuser');
+        at C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\tests\assertions.spec.js:40:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\assertions-uso-de-assertions-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\assertions-uso-de-assertions-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\assertions-uso-de-assertions-firefox\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="firefox" tests="2" failures="0" skipped="0" time="38.447" errors="0">
+<testcase name="has title" classname="example.spec.js" time="21.349">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="17.098">
+</testcase>
+</testsuite>
+<testsuite name="locators.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="firefox" tests="4" failures="0" skipped="0" time="47.198" errors="0">
+<testcase name="mapeo de elementos" classname="locators.spec.js" time="22.962">
+</testcase>
+<testcase name="error de modo estricto" classname="locators.spec.js" time="5.045">
+</testcase>
+<testcase name="ID dinamico o carga de elementos" classname="locators.spec.js" time="11.931">
+</testcase>
+<testcase name="Tipos de espera" classname="locators.spec.js" time="7.26">
+</testcase>
+</testsuite>
+<testsuite name="Login.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="firefox" tests="3" failures="1" skipped="0" time="24.046" errors="0">
+<testcase name="inicio de sesion" classname="Login.spec.js" time="11.869">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Login-inicio-de-sesion-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Login-inicio-de-sesion-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\Login-inicio-de-sesion-firefox\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [firefox] › Login.spec.js:5:5 › inicio de sesion ─────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('#nameofuser')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('#nameofuser') with timeout 5000ms
+      - waiting for locator('#nameofuser')
+        9 × locator resolved to <a href="#" id="nameofuser" class="nav-link"></a>
+          - unexpected value "hidden"
+
+
+      16 |     await expect(
+      17 |         page.locator('#nameofuser')
+    > 18 |     ).toBeVisible();
+         |       ^
+      19 |
+      20 | });
+      21 |
+        at C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\tests\Login.spec.js:18:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Login-inicio-de-sesion-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Login-inicio-de-sesion-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Login-inicio-de-sesion-firefox\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="usuario invalido" classname="Login.spec.js" time="6.72">
+</testcase>
+<testcase name="contrasena invalida" classname="Login.spec.js" time="5.457">
+</testcase>
+</testsuite>
+<testsuite name="Shop\cart.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="firefox" tests="3" failures="2" skipped="0" time="37.616" errors="0">
+<testcase name="Agregar Samsung Galaxy S6 al carrito" classname="Shop\cart.spec.js" time="10.141">
+</testcase>
+<testcase name="Agregar Nokia Lumia 1520 al carrito" classname="Shop\cart.spec.js" time="13.285">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [firefox] › Shop\cart.spec.js:6:9 › Agregar Nokia Lumia 1520 al carrito ──────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'Nokia Lumia 1520' }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })
+
+
+      17 |         await expect(
+      18 |             cartPage.rowFor(product.productName)
+    > 19 |         ).toBeVisible();
+         |           ^
+      20 |     });
+      21 |
+      22 | }
+        at C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\tests\Shop\cart.spec.js:19:11
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Agregar Sony Xperia Z5 al carrito" classname="Shop\cart.spec.js" time="14.19">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [firefox] › Shop\cart.spec.js:6:9 › Agregar Sony Xperia Z5 al carrito ────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'Sony xperia z5' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('row').filter({ hasText: 'Sony xperia z5' }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ hasText: 'Sony xperia z5' })
+
+
+      17 |         await expect(
+      18 |             cartPage.rowFor(product.productName)
+    > 19 |         ).toBeVisible();
+         |           ^
+      20 |     });
+      21 |
+      22 | }
+        at C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\tests\Shop\cart.spec.js:19:11
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="Shop\checkout.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="firefox" tests="1" failures="0" skipped="0" time="24.97" errors="0">
+<testcase name="Compra completa" classname="Shop\checkout.spec.js" time="24.97">
+</testcase>
+</testsuite>
+<testsuite name="assertions.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="webkit" tests="1" failures="0" skipped="0" time="12.417" errors="0">
+<testcase name="uso de assertions" classname="assertions.spec.js" time="12.417">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="webkit" tests="2" failures="0" skipped="0" time="10.642" errors="0">
+<testcase name="has title" classname="example.spec.js" time="5.304">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="5.338">
+</testcase>
+</testsuite>
+<testsuite name="locators.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="webkit" tests="4" failures="0" skipped="0" time="25.249" errors="0">
+<testcase name="mapeo de elementos" classname="locators.spec.js" time="6.716">
+</testcase>
+<testcase name="error de modo estricto" classname="locators.spec.js" time="7.103">
+</testcase>
+<testcase name="ID dinamico o carga de elementos" classname="locators.spec.js" time="6.75">
+</testcase>
+<testcase name="Tipos de espera" classname="locators.spec.js" time="4.68">
+</testcase>
+</testsuite>
+<testsuite name="Login.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="webkit" tests="3" failures="2" skipped="0" time="34.106" errors="0">
+<testcase name="inicio de sesion" classname="Login.spec.js" time="11.533">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Login-inicio-de-sesion-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Login-inicio-de-sesion-webkit\video.webm]]
+
+[[ATTACHMENT|test-results\Login-inicio-de-sesion-webkit\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [webkit] › Login.spec.js:5:5 › inicio de sesion ──────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('#nameofuser')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('#nameofuser') with timeout 5000ms
+      - waiting for locator('#nameofuser')
+        11 × locator resolved to <a href="#" id="nameofuser" class="nav-link"></a>
+           - unexpected value "hidden"
+
+
+      16 |     await expect(
+      17 |         page.locator('#nameofuser')
+    > 18 |     ).toBeVisible();
+         |       ^
+      19 |
+      20 | });
+      21 |
+        at C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\tests\Login.spec.js:18:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Login-inicio-de-sesion-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Login-inicio-de-sesion-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Login-inicio-de-sesion-webkit\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="usuario invalido" classname="Login.spec.js" time="16.724">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Login-usuario-invalido-webkit\video.webm]]
+
+[[ATTACHMENT|test-results\Login-usuario-invalido-webkit\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toContain(expected) // indexOf" type="expect.toContain">
+<![CDATA[  [webkit] › Login.spec.js:24:9 › usuario invalido ─────────────────────────────────────────────────
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected substring: "User does not exist."
+    Received string:    "Please fill out Username and Password."
+
+      31 |
+      32 |             expect(dialog.message())
+    > 33 |                 .toContain(login.error);
+         |                  ^
+      34 |
+      35 |             await dialog.accept();
+      36 |
+        at _Page.<anonymous> (C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\tests\Login.spec.js:33:18)
+
+    Error: locator.click: Test ended.
+    Call log:
+      - waiting for locator('button[onclick="logIn()"]')
+        - locator resolved to <button type="button" onclick="logIn()" class="btn btn-primary">Log in</button>
+      - attempting click action
+        - waiting for element to be visible, enabled and stable
+        - element is visible, enabled and stable
+        - scrolling into view if needed
+        - done scrolling
+        - performing click action
+
+
+       at ..\pages\LoginPage.js:20
+
+      18 |         await this.password.fill(clave);
+      19 |
+    > 20 |         await this.submitButton.click();
+         |                                 ^
+      21 |
+      22 |     }
+      23 |
+        at LoginPage.login (C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\pages\LoginPage.js:20:33)
+        at C:\Users\ACER\Documents\terminal arones\proyecto_final_Arones_Bendezu\tests\Login.spec.js:39:9
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Login-usuario-invalido-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Login-usuario-invalido-webkit\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="contrasena invalida" classname="Login.spec.js" time="5.849">
+</testcase>
+</testsuite>
+<testsuite name="Shop\cart.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="webkit" tests="3" failures="0" skipped="0" time="24.43" errors="0">
+<testcase name="Agregar Samsung Galaxy S6 al carrito" classname="Shop\cart.spec.js" time="7.924">
+</testcase>
+<testcase name="Agregar Nokia Lumia 1520 al carrito" classname="Shop\cart.spec.js" time="8.833">
+</testcase>
+<testcase name="Agregar Sony Xperia Z5 al carrito" classname="Shop\cart.spec.js" time="7.673">
+</testcase>
+</testsuite>
+<testsuite name="Shop\checkout.spec.js" timestamp="2026-11-21T02:56:11.964Z" hostname="webkit" tests="1" failures="0" skipped="0" time="7.21" errors="0">
+<testcase name="Compra completa" classname="Shop\checkout.spec.js" time="7.21">
 </testcase>
 </testsuite>
 </testsuites>

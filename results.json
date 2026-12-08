@@ -3,8 +3,7 @@
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
       "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\node_modules\\@playwright\\test\\cli.js",
-      "test",
-      "--project=chromium"
+      "test"
     ],
     "configFile": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\playwright.config.js",
     "rootDir": "C:/Users/ACER/Documents/terminal arones/proyecto_final_Arones_Bendezu/tests",
@@ -109,6 +108,82 @@
         "dependencies": [],
         "ignoreSnapshots": false,
         "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "firefox",
+        "testDir": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests",
+        "snapshotDir": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://demoblaze.com",
+          "screenshot": "only-on-failure",
+          "trace": "on-first-retry",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests",
+        "snapshotDir": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://demoblaze.com",
+          "screenshot": "only-on-failure",
+          "trace": "on-first-retry",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
       }
     ],
     "quiet": false,
@@ -172,12 +247,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5640,
+                  "duration": 9554,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:04.800Z",
+                  "startTime": "2026-11-21T02:56:13.979Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -186,6 +261,114 @@
             }
           ],
           "id": "4cf67306dc47f75b569a-0d7cf4fa886ecd147079",
+          "file": "assertions.spec.js",
+          "line": 3,
+          "column": 5
+        },
+        {
+          "title": "uso de assertions",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 22670,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#logInModal')\nExpected: hidden\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#logInModal') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#logInModal')\u001b[22m\n\u001b[2m    3 × locator resolved to <div tabindex=\"-1\" role=\"dialog\" id=\"logInModal\" class=\"modal fade show\" aria-labelledby=\"logInModalLabel\">…</div>\u001b[22m\n\u001b[2m      - unexpected value \"visible\"\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#logInModal')\nExpected: hidden\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#logInModal') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#logInModal')\u001b[22m\n\u001b[2m    3 × locator resolved to <div tabindex=\"-1\" role=\"dialog\" id=\"logInModal\" class=\"modal fade show\" aria-labelledby=\"logInModalLabel\">…</div>\u001b[22m\n\u001b[2m      - unexpected value \"visible\"\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\n    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\assertions.spec.js:40:30",
+                    "location": {
+                      "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\assertions.spec.js",
+                      "column": 30,
+                      "line": 40
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 38 |\u001b[39m\n \u001b[90m 39 |\u001b[39m   \u001b[90m// Espera a que desaparezca el modal\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m   \u001b[36mawait\u001b[39m expect(locatorModal)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m\n \u001b[90m 42 |\u001b[39m   \u001b[90m// Valida que el usuario inició sesión\u001b[39m\n \u001b[90m 43 |\u001b[39m   \u001b[36mconst\u001b[39m locatorUser \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\assertions.spec.js",
+                        "column": 30,
+                        "line": 40
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#logInModal')\nExpected: hidden\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#logInModal') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#logInModal')\u001b[22m\n\u001b[2m    3 × locator resolved to <div tabindex=\"-1\" role=\"dialog\" id=\"logInModal\" class=\"modal fade show\" aria-labelledby=\"logInModalLabel\">…</div>\u001b[22m\n\u001b[2m      - unexpected value \"visible\"\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\n\n\u001b[0m \u001b[90m 38 |\u001b[39m\n \u001b[90m 39 |\u001b[39m   \u001b[90m// Espera a que desaparezca el modal\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m   \u001b[36mawait\u001b[39m expect(locatorModal)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m\n \u001b[90m 42 |\u001b[39m   \u001b[90m// Valida que el usuario inició sesión\u001b[39m\n \u001b[90m 43 |\u001b[39m   \u001b[36mconst\u001b[39m locatorUser \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\assertions.spec.js:40:30\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:56:37.636Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\assertions-uso-de-assertions-firefox\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\assertions-uso-de-assertions-firefox\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\assertions-uso-de-assertions-firefox\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\assertions.spec.js",
+                    "column": 30,
+                    "line": 40
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "4cf67306dc47f75b569a-8e7bbf4c21d7fcb94de5",
+          "file": "assertions.spec.js",
+          "line": 3,
+          "column": 5
+        },
+        {
+          "title": "uso de assertions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 12417,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:42.221Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4cf67306dc47f75b569a-0e93235223f70b76221f",
           "file": "assertions.spec.js",
           "line": 3,
           "column": 5
@@ -214,12 +397,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 2599,
+                  "duration": 7732,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:04.706Z",
+                  "startTime": "2026-11-21T02:56:14.113Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -248,12 +431,12 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 3151,
+                  "duration": 8185,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:04.668Z",
+                  "startTime": "2026-11-21T02:56:14.016Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -262,6 +445,142 @@
             }
           ],
           "id": "dd9b2edffe9b7501040c-18206e4c4b88f5cba6b3",
+          "file": "example.spec.js",
+          "line": 11,
+          "column": 5
+        },
+        {
+          "title": "has title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 21349,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:56:40.301Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-d4c717b31af4a9f2966c",
+          "file": "example.spec.js",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "get started link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17098,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:56:42.250Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-bd27acb1ede64c49a8c2",
+          "file": "example.spec.js",
+          "line": 11,
+          "column": 5
+        },
+        {
+          "title": "has title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5304,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:42.210Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-81956d889397891855b6",
+          "file": "example.spec.js",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "get started link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5338,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:48.456Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-79dcc7ee73f3a5ca9814",
           "file": "example.spec.js",
           "line": 11,
           "column": 5
@@ -290,12 +609,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 3791,
+                  "duration": 8789,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:04.745Z",
+                  "startTime": "2026-11-21T02:56:14.014Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -324,12 +643,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 2913,
+                  "duration": 2368,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:08.101Z",
+                  "startTime": "2026-11-21T02:56:25.013Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -358,12 +677,12 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 3094,
+                  "duration": 2637,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:08.381Z",
+                  "startTime": "2026-11-21T02:56:25.566Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -392,12 +711,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 2618,
+                  "duration": 2659,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:09.300Z",
+                  "startTime": "2026-11-21T02:56:25.998Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -406,6 +725,278 @@
             }
           ],
           "id": "8abad3716f40388ac053-4192eb72c6c7733b61fe",
+          "file": "locators.spec.js",
+          "line": 44,
+          "column": 5
+        },
+        {
+          "title": "mapeo de elementos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 22962,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:56:40.986Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-53ee64e70488eb3ee52a",
+          "file": "locators.spec.js",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "error de modo estricto",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5045,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:06.414Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-0a0af6d60cca45fbef36",
+          "file": "locators.spec.js",
+          "line": 26,
+          "column": 5
+        },
+        {
+          "title": "ID dinamico o carga de elementos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 11931,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:12.278Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-4b16862c9f98a8fc1f7e",
+          "file": "locators.spec.js",
+          "line": 35,
+          "column": 5
+        },
+        {
+          "title": "Tipos de espera",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7260,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:08.089Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-4840031154e6d29b61f8",
+          "file": "locators.spec.js",
+          "line": 44,
+          "column": 5
+        },
+        {
+          "title": "mapeo de elementos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6716,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:52.096Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-597d3382b4c76a47cd1d",
+          "file": "locators.spec.js",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "error de modo estricto",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7103,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:54.228Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-5f03ae29da5804318efb",
+          "file": "locators.spec.js",
+          "line": 26,
+          "column": 5
+        },
+        {
+          "title": "ID dinamico o carga de elementos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 6750,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:58:01.847Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-1640fca94e1f3980499e",
+          "file": "locators.spec.js",
+          "line": 35,
+          "column": 5
+        },
+        {
+          "title": "Tipos de espera",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4680,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:59.072Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8abad3716f40388ac053-1d0843a9980d62db6519",
           "file": "locators.spec.js",
           "line": 44,
           "column": 5
@@ -431,15 +1022,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4898,
+                  "duration": 5405,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:11.113Z",
+                  "startTime": "2026-11-21T02:56:26.906Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -465,15 +1056,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 3199,
+                  "duration": 4148,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:11.544Z",
+                  "startTime": "2026-11-21T02:56:27.608Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -499,15 +1090,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 3360,
+                  "duration": 3865,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:11.572Z",
+                  "startTime": "2026-11-21T02:56:28.292Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -516,6 +1107,333 @@
             }
           ],
           "id": "a117b01ab0140ca0a337-491b882fc7fd003bd8d7",
+          "file": "Login.spec.js",
+          "line": 24,
+          "column": 9
+        },
+        {
+          "title": "inicio de sesion",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 11869,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#nameofuser')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#nameofuser') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#nameofuser')\u001b[22m\n\u001b[2m    9 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\"></a>\u001b[22m\n\u001b[2m      - unexpected value \"hidden\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#nameofuser')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#nameofuser') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#nameofuser')\u001b[22m\n\u001b[2m    9 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\"></a>\u001b[22m\n\u001b[2m      - unexpected value \"hidden\"\u001b[22m\n\n    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js:18:7",
+                    "location": {
+                      "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                      "column": 7,
+                      "line": 18
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\n \u001b[90m 17 |\u001b[39m         page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                        "column": 7,
+                        "line": 18
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#nameofuser')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#nameofuser') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#nameofuser')\u001b[22m\n\u001b[2m    9 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\"></a>\u001b[22m\n\u001b[2m      - unexpected value \"hidden\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\n \u001b[90m 17 |\u001b[39m         page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js:18:7\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:10.850Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-inicio-de-sesion-firefox\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-inicio-de-sesion-firefox\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-inicio-de-sesion-firefox\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                    "column": 7,
+                    "line": 18
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a117b01ab0140ca0a337-7d103dbcd54122acaf63",
+          "file": "Login.spec.js",
+          "line": 5,
+          "column": 5
+        },
+        {
+          "title": "usuario invalido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6720,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:11.703Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a117b01ab0140ca0a337-7d9452bea36286614674",
+          "file": "Login.spec.js",
+          "line": 24,
+          "column": 9
+        },
+        {
+          "title": "contrasena invalida",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5457,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:15.461Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a117b01ab0140ca0a337-c37e56f4479b9d1cdab7",
+          "file": "Login.spec.js",
+          "line": 24,
+          "column": 9
+        },
+        {
+          "title": "inicio de sesion",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 11533,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#nameofuser')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#nameofuser') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#nameofuser')\u001b[22m\n\u001b[2m    11 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\"></a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#nameofuser')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#nameofuser') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#nameofuser')\u001b[22m\n\u001b[2m    11 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\"></a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js:18:7",
+                    "location": {
+                      "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                      "column": 7,
+                      "line": 18
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\n \u001b[90m 17 |\u001b[39m         page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                        "column": 7,
+                        "line": 18
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#nameofuser')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#nameofuser') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#nameofuser')\u001b[22m\n\u001b[2m    11 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\"></a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\n \u001b[90m 17 |\u001b[39m         page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js:18:7\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:59.475Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-inicio-de-sesion-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-inicio-de-sesion-webkit\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-inicio-de-sesion-webkit\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                    "column": 7,
+                    "line": 18
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a117b01ab0140ca0a337-7d45b3266648027b329a",
+          "file": "Login.spec.js",
+          "line": 5,
+          "column": 5
+        },
+        {
+          "title": "usuario invalido",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 16724,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"User does not exist.\"\u001b[39m\nReceived string:    \u001b[31m\"Please fill out Username and Password.\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"User does not exist.\"\u001b[39m\nReceived string:    \u001b[31m\"Please fill out Username and Password.\"\u001b[39m\n    at _Page.<anonymous> (C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js:33:18)",
+                    "location": {
+                      "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                      "column": 18,
+                      "line": 33
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m             expect(dialog\u001b[33m.\u001b[39mmessage())\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 33 |\u001b[39m                 \u001b[33m.\u001b[39mtoContain(login\u001b[33m.\u001b[39merror)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m             \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39maccept()\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                        "column": 18,
+                        "line": 33
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"User does not exist.\"\u001b[39m\nReceived string:    \u001b[31m\"Please fill out Username and Password.\"\u001b[39m\n\n\u001b[0m \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m             expect(dialog\u001b[33m.\u001b[39mmessage())\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 33 |\u001b[39m                 \u001b[33m.\u001b[39mtoContain(login\u001b[33m.\u001b[39merror)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m             \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39maccept()\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m\u001b[0m\n\u001b[2m    at _Page.<anonymous> (C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js:33:18)\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\pages\\LoginPage.js",
+                        "column": 33,
+                        "line": 20
+                      },
+                      "message": "Error: locator.click: Test ended.\nCall log:\n\u001b[2m  - waiting for locator('button[onclick=\"logIn()\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" onclick=\"logIn()\" class=\"btn btn-primary\">Log in</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\LoginPage.js:20\n\n\u001b[0m \u001b[90m 18 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpassword\u001b[33m.\u001b[39mfill(clave)\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msubmitButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m     }\n \u001b[90m 23 |\u001b[39m\u001b[0m\n\u001b[2m    at LoginPage.login (C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\pages\\LoginPage.js:20:33)\u001b[22m\n\u001b[2m    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js:39:9\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:58:01.508Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-usuario-invalido-webkit\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Login-usuario-invalido-webkit\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Login.spec.js",
+                    "column": 18,
+                    "line": 33
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a117b01ab0140ca0a337-5bf94f06ba9f38e011d3",
+          "file": "Login.spec.js",
+          "line": 24,
+          "column": 9
+        },
+        {
+          "title": "contrasena invalida",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5849,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:58:03.816Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a117b01ab0140ca0a337-b663ce105b458fe8373b",
           "file": "Login.spec.js",
           "line": 24,
           "column": 9
@@ -544,12 +1462,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 6358,
+                  "duration": 6509,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:12.012Z",
+                  "startTime": "2026-11-21T02:56:28.969Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -575,15 +1493,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 5524,
+                  "duration": 6200,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:14.849Z",
+                  "startTime": "2026-11-21T02:56:32.056Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -609,15 +1527,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 5606,
+                  "duration": 5387,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:15.019Z",
+                  "startTime": "2026-11-21T02:56:32.287Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -626,6 +1544,290 @@
             }
           ],
           "id": "75a925743161f3539c2e-499b977836ae82156f0c",
+          "file": "Shop/cart.spec.js",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "title": "Agregar Samsung Galaxy S6 al carrito",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 10141,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:18.730Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "75a925743161f3539c2e-48d05b1f7efa7df6b62a",
+          "file": "Shop/cart.spec.js",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "title": "Agregar Nokia Lumia 1520 al carrito",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13285,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'Nokia Lumia 1520' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'Nokia Lumia 1520' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })\u001b[22m\n\n    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js:19:11",
+                    "location": {
+                      "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js",
+                      "column": 11,
+                      "line": 19
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 17 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\n \u001b[90m 18 |\u001b[39m             cartPage\u001b[33m.\u001b[39mrowFor(product\u001b[33m.\u001b[39mproductName)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m         )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m }\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js",
+                        "column": 11,
+                        "line": 19
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'Nokia Lumia 1520' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'Nokia Lumia 1520' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 17 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\n \u001b[90m 18 |\u001b[39m             cartPage\u001b[33m.\u001b[39mrowFor(product\u001b[33m.\u001b[39mproductName)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m         )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m }\u001b[0m\n\u001b[2m    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js:19:11\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:21.164Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Shop-cart-Agregar-Nokia-Lumia-1520-al-carrito-firefox\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js",
+                    "column": 11,
+                    "line": 19
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "75a925743161f3539c2e-7f1e7228f3c7d76d97ee",
+          "file": "Shop/cart.spec.js",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "title": "Agregar Sony Xperia Z5 al carrito",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 14190,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'Sony xperia z5' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'Sony xperia z5' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'Sony xperia z5' })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'Sony xperia z5' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'Sony xperia z5' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'Sony xperia z5' })\u001b[22m\n\n    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js:19:11",
+                    "location": {
+                      "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js",
+                      "column": 11,
+                      "line": 19
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 17 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\n \u001b[90m 18 |\u001b[39m             cartPage\u001b[33m.\u001b[39mrowFor(product\u001b[33m.\u001b[39mproductName)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m         )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m }\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js",
+                        "column": 11,
+                        "line": 19
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ hasText: 'Sony xperia z5' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('row').filter({ hasText: 'Sony xperia z5' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ hasText: 'Sony xperia z5' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 17 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\n \u001b[90m 18 |\u001b[39m             cartPage\u001b[33m.\u001b[39mrowFor(product\u001b[33m.\u001b[39mproductName)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m         )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m }\u001b[0m\n\u001b[2m    at C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js:19:11\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:29.418Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\test-results\\Shop-cart-Agregar-Sony-Xperia-Z5-al-carrito-firefox\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\ACER\\Documents\\terminal arones\\proyecto_final_Arones_Bendezu\\tests\\Shop\\cart.spec.js",
+                    "column": 11,
+                    "line": 19
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "75a925743161f3539c2e-7e5431768334d9393be9",
+          "file": "Shop/cart.spec.js",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "title": "Agregar Samsung Galaxy S6 al carrito",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 7924,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:58:09.084Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "75a925743161f3539c2e-70e51a0469c64b33d932",
+          "file": "Shop/cart.spec.js",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "title": "Agregar Nokia Lumia 1520 al carrito",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8833,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:58:09.780Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "75a925743161f3539c2e-4cdfa1bb121b20bc670c",
+          "file": "Shop/cart.spec.js",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "title": "Agregar Sony Xperia Z5 al carrito",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7673,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:58:13.802Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "75a925743161f3539c2e-6258bac6b0df5cd16575",
           "file": "Shop/cart.spec.js",
           "line": 6,
           "column": 9
@@ -651,15 +1853,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5048,
+                  "duration": 5571,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-16T23:18:16.080Z",
+                  "startTime": "2026-11-21T02:56:32.618Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -671,17 +1873,85 @@
           "file": "Shop/checkout.spec.js",
           "line": 6,
           "column": 9
+        },
+        {
+          "title": "Compra completa",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 24970,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:57:32.935Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "87f2eed7202976505e69-c28294ae31c16ef51821",
+          "file": "Shop/checkout.spec.js",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "title": "Compra completa",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 7210,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-21T02:58:17.059Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "87f2eed7202976505e69-89bde222a422ec23124f",
+          "file": "Shop/checkout.spec.js",
+          "line": 6,
+          "column": 9
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-16T23:18:03.233Z",
-    "duration": 18080.212,
-    "expected": 14,
+    "startTime": "2026-11-21T02:56:11.778Z",
+    "duration": 132766.064,
+    "expected": 36,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 6,
     "flaky": 0
   }
 }
