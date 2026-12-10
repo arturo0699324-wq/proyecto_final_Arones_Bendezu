@@ -1,0 +1,2749 @@
+{
+  "info": {
+    "_postman_id": "83498430-e15a-42e5-a6cf-47be891bf1ee",
+    "name": "ToolShop - Pruebas API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60343310",
+    "_collection_link": "https://go.postman.co/collection/60343310-83498430-e15a-42e5-a6cf-47be891bf1ee?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "roles",
+      "item": [
+        {
+          "name": "03 Admin",
+          "item": [
+            {
+              "name": "GET /users admin",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Código esperado 200\", () => {",
+                      "    pm.response.to.have.status(200);",
+                      "});",
+                      "pm.environment.set(\"idAdmin\", pm.response.json().id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{tokenAdmin}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/me",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "me"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GET /users admin - detalle",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Código esperado 200\", () => {",
+                      "    pm.response.to.have.status(200);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{tokenAdmin}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/me",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "me"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GET /brands admin",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{tokenAdmin}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/brands",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "brands"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "02 Usuario",
+          "item": [
+            {
+              "name": "GET Brands usuario",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Código esperado 200\", () => {",
+                      "    pm.response.to.have.status(200);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{tokenUser}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/brands",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "brands"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GET /users/me usuario",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Código esperado 200\", () => {",
+                      "    pm.response.to.have.status(200);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{tokenUser}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/me",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "me"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GET /users – usuario común – 403",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /brands/id-inexistente-000 usuario",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{tokenUser}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/brands/id-inexistente-000",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "brands",
+                    "id-inexistente-000"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "00 Auth",
+          "item": [
+            {
+              "name": "POST users login – usuario común – 200",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "const data = pm.response.json();",
+                      "pm.test(\"Login → 200\", () => pm.response.to.have.status(200));",
+                      "pm.environment.set(\"tokenUser\", data.access_token);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"customer@practicesoftwaretesting.com\",\r\n  \"password\": \"welcome01\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/login",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "POST users login – admin – 200",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "const data = pm.response.json();",
+                      "pm.test(\"Login → 200\", () => pm.response.to.have.status(200));",
+                      "pm.environment.set(\"tokenAdmin\", data.access_token);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"admin@practicesoftwaretesting.com\",\r\n  \"password\": \"welcome01\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/login",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "04 accesos no autorizados",
+          "item": [
+            {
+              "name": "GET users idAdmin – sin token – 401",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/{{idAdmin}}",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "{{idAdmin}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GET users idAdmin – con token – 401 Copy",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{tokenAdmin}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/{{idAdmin}}",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "{{idAdmin}}"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "01 Sin Token",
+          "item": [
+            {
+              "name": "GET Brands",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Código esperado 200\", () => {\r\n    pm.response.to.have.status(200);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/brands",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "brands"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GET /users/me",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Código esperado 401\", () => {",
+                      "    pm.response.to.have.status(401);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/me",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "me"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GET /users",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /brands/{id}",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/brands/id-inexistente-000",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "brands",
+                    "id-inexistente-000"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flujo",
+      "item": [
+        {
+          "name": "Cart",
+          "item": [
+            {
+              "name": "CART-CP01 Crear carrito - Positivo",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "// Aserción para verificar que exista 'id'",
+                      "pm.test(\"Response contains id\", function () {",
+                      "    const jsonData = pm.response.json();",
+                      "    pm.expect(jsonData.id).to.exist;",
+                      "});",
+                      "",
+                      "// Aserción para validar tiempo de respuesta",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});",
+                      "",
+                      "// Guardar el 'id' del carrito en la variable de entorno 'tokenCar'",
+                      "const jsonData = pm.response.json();",
+                      "pm.environment.set(\"tokenCar\", jsonData.id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/carts",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CP02 Agregar producto a carrito -Positivo",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n   \"product_id\": \"{{productId}}\",\r\n   \"quantity\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/{{tokenCar}}",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "{{tokenCar}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CP03 Obtener carrito existente - Positivo",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {",
+                      "    pm.response.to.have.status(200);",
+                      "});",
+                      "",
+                      "pm.test(\"Response contains cart id\", function () {",
+                      "    const jsonData = pm.response.json();",
+                      "    pm.expect(jsonData.id).to.exist;",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/{{tokenCar}}",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "{{tokenCar}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CP05 Actualizar cantidad de producto - Positivo",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n   \"product_id\": \"{{productId}}\",\r\n   \"quantity\": 2\r\n}  ",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/{{tokenCar}}/product/quantity",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "{{tokenCar}}",
+                    "product",
+                    "quantity"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CP04 Eliminar carrito existente - Positivo",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 204\", function () {",
+                      "    pm.response.to.have.status(204);",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/{{tokenCar}}",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "{{tokenCar}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CN01 Obtener carrito inexistente - 404",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\npm.test(\"Response contains error message\", function () {\r\n    const jsonData = pm.response.json();\r\n    pm.expect(jsonData.message).to.exist;\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/carrito-inexistente",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "carrito-inexistente"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CN02 Eliminar carrito inexistente - 404",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\npm.test(\"Response contains error message\", function () {\r\n    const jsonData = pm.response.json();\r\n    pm.expect(jsonData.message).to.exist;\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/carrito-inexistente",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "carrito-inexistente"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CN03 Agregar producto inexistente - 404",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\npm.test(\"Response contains error message\", function () {\r\n    const jsonData = pm.response.json();\r\n    pm.expect(jsonData.message).to.exist;\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"product_id\": \"producto-inexistente\",\r\n  \"quantity\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/01m8awask3xrvjd4qvm181rmet",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "01m8awask3xrvjd4qvm181rmet"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CART-CN04 Actualizar producto inexistente - 404",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 404\", function () {",
+                      "    pm.response.to.have.status(404);",
+                      "});",
+                      "",
+                      "pm.test(\"Response contains error message\", function () {",
+                      "    const jsonData = pm.response.json();",
+                      "    pm.expect(jsonData.message).to.exist;",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"product_id\": \"producto-inexistente\",\r\n  \"quantity\": 2\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/carts/{{tokenCar}}/product/quantity",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "carts",
+                    "{{tokenCar}}",
+                    "product",
+                    "quantity"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PRODUCTID",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Response contains product id\", function () {",
+                      "    const jsonData = pm.response.json();",
+                      "    const products = Array.isArray(jsonData) ? jsonData : jsonData.data;",
+                      "",
+                      "    pm.expect(products).to.be.an(\"array\").that.is.not.empty;",
+                      "    pm.expect(products[0].id).to.exist;",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});",
+                      "",
+                      "const jsonData = pm.response.json();",
+                      "const products = Array.isArray(jsonData) ? jsonData : jsonData.data;",
+                      "",
+                      "if (Array.isArray(products) && products.length > 0 && products[0].id) {",
+                      "    pm.environment.set(\"productId\", products[0].id);",
+                      "}"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/products",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "products"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Payment",
+          "item": [
+            {
+              "name": "PAY-CP01 Pago por transferencia válido",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {\r\n    pm.response.to.have.status(200);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"payment_method\": \"bank-transfer\",\r\n  \"payment_details\": {\r\n    \"bank_name\": \"BCP\",\r\n    \"account_name\": \"Arturo Bendezu\",\r\n    \"account_number\": \"123456789\"\r\n  }\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/payment/check",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "payment",
+                    "check"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PAY-CP03 BBVA",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {",
+                      "    pm.response.to.have.status(200);",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"payment_method\": \"bank-transfer\",\r\n  \"payment_details\": {\r\n    \"bank_name\": \"BBVA\",\r\n    \"account_name\": \"Arturo Bendezu\",\r\n    \"account_number\": \"111222333\"\r\n  }\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/payment/check",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "payment",
+                    "check"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PAY-CP02 Banco diferente",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {\r\n    pm.response.to.have.status(200);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"payment_method\": \"bank-transfer\",\r\n  \"payment_details\": {\r\n    \"bank_name\": \"BCP\",\r\n    \"account_name\": \"Arturo Bendezu\",\r\n    \"account_number\": \"123456789\"\r\n  }\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/payment/check",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "payment",
+                    "check"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PAY-CP04 Scotiabank",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {\r\n    pm.response.to.have.status(200);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"payment_method\": \"bank-transfer\",\r\n  \"payment_details\": {\r\n    \"bank_name\": \"Scotiabank\",\r\n    \"account_name\": \"Arturo Bendezu\",\r\n    \"account_number\": \"444555666\"\r\n  }\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/payment/check",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "payment",
+                    "check"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Users",
+          "item": [
+            {
+              "name": "USER-CP01 Login válido - 200",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {\r\n    pm.response.to.have.status(200);\r\n});\r\n\r\npm.test(\"Response contains access token\", function () {\r\n    const jsonData = pm.response.json();\r\n    pm.expect(jsonData.access_token).to.exist;\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});\r\nconst jsonData2 = pm.response.json();\r\npm.environment.set(\"token\", jsonData2.access_token);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"customer@practicesoftwaretesting.com\",\r\n  \"password\": \"welcome01\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/login",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN01 Login con contraseña incorrecta - 401",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 401\", function () {\r\n    pm.response.to.have.status(401);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"customer@practicesoftwaretesting.com\",\r\n  \"password\": \"123456\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/login",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CP02 Obtener perfil autenticado - 200",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {\r\n    pm.response.to.have.status(200);\r\n});\r\n\r\npm.test(\"Response contains user data\", function () {\r\n    const jsonData = pm.response.json();\r\n    pm.expect(jsonData).to.exist;\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});\r\nconst userData = pm.response.json();\r\n\r\npm.environment.set(\"userId\", userData.id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{token}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/me",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "me"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN02 Obtener perfil sin token - 401",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 401\", function () {\r\n    pm.response.to.have.status(401);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/me",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "me"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CP03 Obtener usuario específico - 200",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {",
+                      "    pm.response.to.have.status(200);",
+                      "});",
+                      "",
+                      "pm.test(\"Response contains user id\", function () {",
+                      "    const jsonData = pm.response.json();",
+                      "    pm.expect(jsonData.id).to.exist;",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{token}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/{{userId}}",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "{{userId}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CP04 Refresh token - 200",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 200\", function () {",
+                      "    pm.response.to.have.status(200);",
+                      "});",
+                      "",
+                      "pm.test(\"Response contains access token\", function () {",
+                      "    const jsonData = pm.response.json();",
+                      "    pm.expect(jsonData.access_token).to.exist;",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{token}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{BASE_URL}}/users/refresh",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "refresh"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CP05 Registro válido - 201",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"first_name\": \"Arturo\",\r\n  \"last_name\": \"Bendezu\",\r\n  \"address\": {\r\n    \"street\": \"Av Peru\",\r\n    \"house_number\": \"123\",\r\n    \"city\": \"Pisco\",\r\n    \"state\": \"Ica\",\r\n    \"country\": \"Peru\",\r\n    \"postal_code\": \"11601\"\r\n  },\r\n  \"phone\": \"987654321\",\r\n  \"dob\": \"1990-01-01\",\r\n  \"password\": \"ArturoToolShop2026#Pisco\",\r\n  \"email\": \"arturo.bendezu.2026@mail.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/register",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "register"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN04 Registro con email duplicado - 422",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"first_name\": \"Arturo\",\r\n  \"last_name\": \"Bendezu\",\r\n  \"address\": {\r\n    \"street\": \"Av Peru\",\r\n    \"house_number\": \"123\",\r\n    \"city\": \"Pisco\",\r\n    \"state\": \"Ica\",\r\n    \"country\": \"Peru\",\r\n    \"postal_code\": \"11601\"\r\n  },\r\n  \"phone\": \"987654321\",\r\n  \"dob\": \"1990-01-01\",\r\n  \"password\": \"ArturoToolShop2026#Pisco\",\r\n  \"email\": \"arturo.bendezu.2026@mail.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/register",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "register"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN05 Registro sin email",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"first_name\": \"Arturo\",\r\n  \"last_name\": \"Bendezu\",\r\n  \"address\": {\r\n    \"street\": \"Av Peru\",\r\n    \"house_number\": \"123\",\r\n    \"city\": \"Pisco\",\r\n    \"state\": \"Ica\",\r\n    \"country\": \"Peru\",\r\n    \"postal_code\": \"11601\"\r\n  },\r\n  \"phone\": \"987654321\",\r\n  \"dob\": \"1990-01-01\",\r\n  \"password\": \"ArturoToolShop2026#Pisco\",\r\n  \"email\": \"\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/register",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "register"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN06 Registro sin contraseña",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"first_name\": \"Arturo\",\r\n  \"last_name\": \"Bendezu\",\r\n  \"address\": {\r\n    \"street\": \"Av Peru\",\r\n    \"house_number\": \"123\",\r\n    \"city\": \"Pisco\",\r\n    \"state\": \"Ica\",\r\n    \"country\": \"Peru\",\r\n    \"postal_code\": \"11601\"\r\n  },\r\n  \"phone\": \"987654321\",\r\n  \"dob\": \"1990-01-01\",\r\n  \"email\": \"arturo.bendezu.2026@mail.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/register",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "register"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN07 Registro sin nombre",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"last_name\": \"Bendezu\",\r\n  \"address\": {\r\n    \"street\": \"Av Peru\",\r\n    \"house_number\": \"123\",\r\n    \"city\": \"Pisco\",\r\n    \"state\": \"Ica\",\r\n    \"country\": \"Peru\",\r\n    \"postal_code\": \"11601\"\r\n  },\r\n  \"phone\": \"987654321\",\r\n  \"dob\": \"1990-01-01\",\r\n  \"password\": \"ArturoToolShop2026#Pisco\",\r\n  \"email\": \"arturo.bendezu.2026@mail.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/register",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "register"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN08 Registro sin apellido",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Response time is less than 2000ms\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"first_name\": \"Arturo\",\r\n  \"address\": {\r\n    \"street\": \"Av Peru\",\r\n    \"house_number\": \"123\",\r\n    \"city\": \"Pisco\",\r\n    \"state\": \"Ica\",\r\n    \"country\": \"Peru\",\r\n    \"postal_code\": \"11601\"\r\n  },\r\n  \"phone\": \"987654321\",\r\n  \"dob\": \"1990-01-01\",\r\n  \"password\": \"ArturoToolShop2026#Pisco\",\r\n  \"email\": \"arturo.bendezu.2026@mail.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/register",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "register"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN09 Login con email inexistente",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {",
+                      "    pm.response.to.have.status(201);",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"noexiste2026@mail.com\",\r\n  \"password\": \"welcome01\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/login",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "USER-CN10 Login sin contraseña",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test(\"Status code is 201\", function () {",
+                      "    pm.response.to.have.status(201);",
+                      "});",
+                      "",
+                      "pm.test(\"Response time is less than 2000ms\", function () {",
+                      "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"customer@practicesoftwaretesting.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BASE_URL}}/users/login",
+                  "host": [
+                    "{{BASE_URL}}"
+                  ],
+                  "path": [
+                    "users",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Product",
+          "item": [
+            {
+              "name": "producto",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/products",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "products"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "esquemas",
+      "item": [
+        {
+          "name": "Caso 01 - Users Login",
+          "item": [
+            {
+              "name": "01 esquema de /users/login",
+              "item": [
+                {
+                  "name": "POST login - esquema contrato - 200",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"customer@practicesoftwaretesting.com\",\n  \"password\": \"welcome01\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/login",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST login - esquema required - 200",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"customer@practicesoftwaretesting.com\",\n  \"password\": \"welcome01\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/login",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "02 laboratorio",
+              "item": [
+                {
+                  "name": "POST login válido - 200",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"customer@practicesoftwaretesting.com\",\n  \"password\": \"welcome01\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/login",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST login password incorrecto - 401",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"customer@practicesoftwaretesting.com\",\n  \"password\": \"123456\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/login",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST login email inválido - 401",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"fake@test.com\",\n  \"password\": \"welcome01\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/login",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST login sin password - 400",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"customer@practicesoftwaretesting.com\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/login",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "03 mock local",
+              "item": [
+                {
+                  "name": "POST mock login válido - 200",
+                  "request": {
+                    "method": "POST",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:4500/users/login",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "4500",
+                      "path": [
+                        "users",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST mock login sin access_token - 200",
+                  "request": {
+                    "method": "POST",
+                    "header": [],
+                    "url": {
+                      "raw": ""
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Caso 02 - Users Me",
+          "item": [
+            {
+              "name": "01 esquema de /users/me",
+              "item": [
+                {
+                  "name": "GET me - esquema contrato - 200",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "type": "text/javascript",
+                        "exec": [
+                          "pm.test(\"Status code is 200\", function () {",
+                          "    pm.response.to.have.status(200);",
+                          "});",
+                          "",
+                          "pm.test(\"Response contains user data\", function () {",
+                          "    const jsonData = pm.response.json();",
+                          "    pm.expect(jsonData).to.exist;",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});",
+                          "const userData = pm.response.json();",
+                          "",
+                          "pm.environment.set(\"userId\", userData.id);"
+                        ]
+                      }
+                    }
+                  ],
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/me",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "me"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "02 laboratorio",
+              "item": [
+                {
+                  "name": "GET me usuario autenticado - 200",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 200\", function () {",
+                          "    pm.response.to.have.status(200);",
+                          "});",
+                          "",
+                          "pm.test(\"Response contains user data\", function () {",
+                          "    const jsonData = pm.response.json();",
+                          "    pm.expect(jsonData).to.exist;",
+                          "    pm.expect(jsonData.id).to.exist;",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});",
+                          "",
+                          "const userData = pm.response.json();",
+                          "pm.environment.set(\"userId\", userData.id);"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/me",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "me"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "GET me sin token - 401",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 401\", function () {",
+                          "    pm.response.to.have.status(401);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/me",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "me"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "GET me token inválido - 401",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 401\", function () {",
+                          "    pm.response.to.have.status(401);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{auth_secret_17re}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/users/me",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "users",
+                        "me"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "03 mock local",
+              "item": [
+                {
+                  "name": "GET mock me válido - 200",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "type": "text/javascript",
+                        "exec": [
+                          "pm.test(\"Status code is 200\", function () {",
+                          "    pm.response.to.have.status(200);",
+                          "});",
+                          "",
+                          "pm.test(\"Response is JSON\", function () {",
+                          "    pm.response.to.be.json;",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});"
+                        ]
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:4500/users/me",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "4500",
+                      "path": [
+                        "users",
+                        "me"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "GET mock me sin token - 401",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 401\", function () {",
+                          "    pm.response.to.have.status(401);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": ""
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Caso 03 - Products",
+          "item": [
+            {
+              "name": "03 mock local",
+              "item": [
+                {
+                  "name": "GET mock products válido - 200",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 200\", function () {",
+                          "    pm.response.to.have.status(200);",
+                          "});",
+                          "",
+                          "pm.test(\"Response is JSON array\", function () {",
+                          "    const data = pm.response.json();",
+                          "    pm.expect(data).to.be.an(\"array\").that.is.not.empty;",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": ""
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "GET mock product inexistente - 404",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 404\", function () {",
+                          "    pm.response.to.have.status(404);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": ""
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "02 laboratorio",
+              "item": [
+                {
+                  "name": "GET products - listar y guardar productId - 200",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 200\", function () {",
+                          "    pm.response.to.have.status(200);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});",
+                          "",
+                          "const jsonData = pm.response.json();",
+                          "const list = Array.isArray(jsonData) ? jsonData : jsonData.data;",
+                          "",
+                          "pm.test(\"Response contains products\", function () {",
+                          "    pm.expect(list).to.be.an(\"array\").that.is.not.empty;",
+                          "    pm.expect(list[0].id).to.exist;",
+                          "});",
+                          "",
+                          "if (Array.isArray(list) && list.length > 0 && list[0].id) {",
+                          "    pm.environment.set(\"productId\", list[0].id);",
+                          "}"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/products",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "products"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "GET product por id existente - 200",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 200\", function () {",
+                          "    pm.response.to.have.status(200);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});",
+                          "",
+                          "const data = pm.response.json();",
+                          "pm.test(\"Product matches requested id\", function () {",
+                          "    pm.expect(data.id).to.exist;",
+                          "    pm.expect(String(data.id)).to.eql(String(pm.environment.get(\"productId\")));",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/products/{{productId}}",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "products",
+                        "{{productId}}"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "GET product inexistente - 404",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 404\", function () {",
+                          "    pm.response.to.have.status(404);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/products/producto-inexistente-999",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "products",
+                        "producto-inexistente-999"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "01 esquema de /products",
+              "item": [
+                {
+                  "name": "GET products - esquema listado - 200",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test(\"Status code is 200\", function () {",
+                          "    pm.response.to.have.status(200);",
+                          "});",
+                          "",
+                          "pm.test(\"Response time is less than 2000ms\", function () {",
+                          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+                          "});",
+                          "",
+                          "const jsonData = pm.response.json();",
+                          "const list = Array.isArray(jsonData) ? jsonData : jsonData.data;",
+                          "",
+                          "pm.test(\"Products list is non-empty array\", function () {",
+                          "    pm.expect(list).to.be.an(\"array\").that.is.not.empty;",
+                          "});",
+                          "",
+                          "pm.test(\"First product has core fields\", function () {",
+                          "    const item = list[0];",
+                          "    pm.expect(item).to.be.an(\"object\");",
+                          "    pm.expect(item.id).to.exist;",
+                          "    pm.expect(item.name).to.be.a(\"string\");",
+                          "    pm.expect(item.price).to.be.a(\"number\");",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/products",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "products"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Caso 04 - Cart",
+          "item": [
+            {
+              "name": "01 esquema de /carts",
+              "item": [
+                {
+                  "name": "POST cart - esquema contrato - 201",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "pm.test('Status code is 201', function () {",
+                          " pm.response.to.have.status(201);",
+                          "});",
+                          "",
+                          "const schema = {",
+                          " type: 'object',",
+                          " properties: {",
+                          "  id: { type: 'string' }",
+                          " }",
+                          "};",
+                          "",
+                          "pm.test('Schema Cart', function () {",
+                          " pm.response.to.have.jsonSchema(schema);",
+                          "});"
+                        ],
+                        "type": "text/javascript"
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"product_id\": \"01\",\n  \"quantity\": 1\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/carts",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "carts"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST cart - esquema required - 201",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"product_id\": \"01\",\n  \"quantity\": 1\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/carts",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "carts"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "02 laboratorio",
+              "item": [
+                {
+                  "name": "Crear carrito - 201",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"product_id\": \"01\",\n  \"quantity\": 1\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/carts",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "carts"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Obtener carrito - 200",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/carts/{{cartId}}",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "carts",
+                        "{{cartId}}"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Actualizar cantidad - 200",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"quantity\": 2\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/carts/{{cartId}}/product/quantity",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "carts",
+                        "{{cartId}}",
+                        "product",
+                        "quantity"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "Carrito inexistente - 404",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{BASE_URL}}/carts/carrito-inexistente",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "carts",
+                        "carrito-inexistente"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "03 mock local",
+              "item": [
+                {
+                  "name": "GET mock cart válido - 200",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:4500/cart",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "4500",
+                      "path": [
+                        "cart"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "GET mock cart inexistente - 404",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:4500/cart-not-found",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "4500",
+                      "path": [
+                        "cart-not-found"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST mock agregar item al carrito - 201",
+                  "request": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n  \"name\": \"Combination Pliers\",\r\n  \"price\": 14.15,\r\n  \"qty\": 1\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:4500/cart/items",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "4500",
+                      "path": [
+                        "cart",
+                        "items"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Caso 05 - Payment",
+          "item": [
+            {
+              "name": "01 esquema de /payments",
+              "item": [
+                {
+                  "name": "POST payment - esquema contrato - 201",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"payment_method\": \"Bank Transfer\",\n  \"account_name\": \"John Doe\",\n  \"account_number\": \"1234567890\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/payments",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "payments"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "02 laboratorio",
+              "item": [
+                {
+                  "name": "POST payment sin método de pago - 400",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"account_name\": \"John Doe\"\n}"
+                    },
+                    "url": {
+                      "raw": "{{BASE_URL}}/payments",
+                      "host": [
+                        "{{BASE_URL}}"
+                      ],
+                      "path": [
+                        "payments"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "03 mock local",
+              "item": [
+                {
+                  "name": "POST mock payment válido - 201",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"payment_method\": \"Bank Transfer\",\n  \"account_name\": \"John Doe\",\n  \"account_number\": \"1234567890\"\n}"
+                    },
+                    "url": {
+                      "raw": "http://localhost:4500/payments",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "4500",
+                      "path": [
+                        "payments"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "POST mock payment sin método de pago - 400",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"account_name\": \"John Doe\"\n}"
+                    },
+                    "url": {
+                      "raw": "http://localhost:4500/payments",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "4500",
+                      "path": [
+                        "payments"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
