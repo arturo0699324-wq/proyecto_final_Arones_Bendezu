@@ -29,7 +29,7 @@ export default defineConfig({
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
   ['list'],
-  ['html', { outputFolder: 'playwright-report', open: 'never' }],
+  ['html', { outputFolder: 'reportes', open: 'never' }],
   ['json', { outputFile: 'results.json' }],
   ['junit', { outputFile: 'results.xml' }]
   ],
