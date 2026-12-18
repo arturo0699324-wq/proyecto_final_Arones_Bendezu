@@ -1,28 +1,56 @@
-name: CI - Verificación inicial
 
+name: CI - Suite UI
 
 on:
   push:
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: read
 
 jobs:
-  verificar:
+  suite-ui:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    strategy:
+      fail-fast: false
+      matrix:
+        navegador: [chromium]
+
+    env:
+      BASE_URL: ${{ vars.BASE_URL }}
+      LOGIN_USER: ${{ secrets.LOGIN_USER }}
+      LOGIN_PASSWORD: ${{ secrets.LOGIN_PASSWORD }}
+
     steps:
       - name: Descargar el código
         uses: actions/checkout@v6
-
 
       - name: Preparar Node.js
         uses: actions/setup-node@v6
         with:
           node-version: lts/*
-
+          cache: npm
 
       - name: Instalar dependencias
         run: npm ci
 
+      - name: Instalar navegadores
+        run: npx playwright install --with-deps ${{ matrix.navegador }}
 
-      - name: Listar las pruebas
-        run: npx playwright test --list
+      - name: Ejecutar las pruebas
+        run: npx playwright test --project=${{ matrix.navegador }}
+
+      - name: Guardar el reporte
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: reporte-playwright-${{ matrix.navegador }}
+          path: |
+            reportes/
+            test-results/
+          retention-days: 7
