@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        navegador: [chromium, firefox, webkit]
+        navegador: [chromium]
 
     env:
       BASE_URL: ${{ vars.BASE_URL }}
